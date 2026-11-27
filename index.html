@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7eee8" />
+  <title>A Little Something for Rusali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="site-shell">
+    <section class="screen hero active" id="welcome">
+      <div class="tiny-label">A LITTLE APPRECIATION NOTE</div>
+      <div class="heart-mark" aria-hidden="true">♡</div>
+      <p class="eyebrow">A small surprise for</p>
+      <h1>Dear <span>Rusali</span></h1>
+      <p class="hero-copy">Some people make work feel a little more like home.</p>
+      <button class="primary-btn" data-go="memories">Open your surprise <span>→</span></button>
+      <p class="small-note">Made with appreciation · from Prince</p>
+    </section>
+
+    <section class="screen content-screen" id="memories">
+      <div class="section-kicker">01 / THE LITTLE MEMORIES</div>
+      <h2>Good people.<br><em>Good memories.</em></h2>
+      <p class="section-intro">A few moments from our time together in the Operations Team.</p>
+      <div class="photo-grid">
+        <figure class="polaroid tilt-left">
+          <img src="assets/team-memory-1.jpg" alt="A team memory at the office" />
+          <figcaption>A lovely team moment</figcaption>
+        </figure>
+        <figure class="polaroid tilt-right">
+          <img src="assets/team-memory-2.jpg" alt="A group selfie with teammates" />
+          <figcaption>Memories worth keeping</figcaption>
+        </figure>
+      </div>
+      <p class="photo-caption">The team may change, but the good memories stay.</p>
+      <button class="text-btn" data-go="letter">A few words for you <span>→</span></button>
+    </section>
+
+    <section class="screen content-screen letter-screen" id="letter">
+      <div class="section-kicker">02 / FROM THE HEART</div>
+      <h2>A few words<br><em>for you.</em></h2>
+      <article class="letter-card">
+        <p>Dear Rusali,</p>
+        <p>Honestly, you are someone I have always looked up to. As a junior, I often came to you with my doubts and questions, and you were always ready to help me patiently.</p>
+        <p>What I appreciate most is the comfort and trust I felt with you. Even if I forgot a process or didn't understand something properly, I never hesitated to ask you again because I knew you would help me. You never made me feel that I was disturbing you.</p>
+        <p>You always made me feel like one of your own. It was more than just a senior-junior connection; there was a warmth and closeness that made me feel comfortable, almost like being guided by an elder sibling.</p>
+        <p>I may not always find the right words to say how much I appreciate it, but your support and the way you treated me have meant a lot. I have learned from you, and I will always remember that.</p>
+        <p>Thank you for being someone I could always count on.</p>
+        <p class="signoff">With respect and warm wishes,<br><strong>Prince</strong></p>
+      </article>
+      <button class="text-btn" data-go="next">One last thing <span>→</span></button>
+    </section>
+
+    <section class="screen content-screen final-screen" id="next">
+      <div class="section-kicker">03 / YOUR NEXT CHAPTER</div>
+      <div class="final-flower" aria-hidden="true">✿</div>
+      <h2>Different team,<br><em>same company.</em></h2>
+      <p class="final-copy">As you move from the Operations Team to the Payment Team, I just want to say that I'm grateful our paths crossed. The desk-side doubts, quick explanations, and everyday conversations will remain lovely memories.</p>
+      <div class="quote-box">“Some people become special not because they are family by blood, but because they make us feel like one of their own.”</div>
+      <p class="final-thanks">Thank you for being you, Rusali. ♡</p>
+      <p class="small-note">Wishing you happiness and all the best in your new role.</p>
+      <div class="signature">— Prince</div>
+      <button class="restart-btn" id="restart">Read it again ↺</button>
+    </section>
+
+    <nav class="progress-dots" aria-label="Page navigation">
+      <button class="dot active" data-go="welcome" aria-label="Welcome"></button>
+      <button class="dot" data-go="memories" aria-label="Memories"></button>
+      <button class="dot" data-go="letter" aria-label="Letter"></button>
+      <button class="dot" data-go="next" aria-label="Best wishes"></button>
+    </nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
