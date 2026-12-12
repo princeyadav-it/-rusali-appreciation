@@ -18,10 +18,10 @@
     <section class="screen hero active" id="welcome">
       <div class="tiny-label">A LITTLE APPRECIATION NOTE</div>
       <div class="heart-mark" aria-hidden="true">♡</div>
-      <p class="eyebrow">A small surprise for</p>
+      <p class="eyebrow">A FEW WORDS FOR</p>
       <h1>Dear <span>Rusali</span></h1>
-      <p class="hero-copy">Some people make work feel a little more like home.</p>
-      <button class="primary-btn" data-go="memories">Open your surprise <span>→</span></button>
+      <p class="hero-copy">A junior’s little thank you for a senior.</p>
+      <button class="primary-btn" data-go="memories">Click Here <span></span></button>
       <p class="small-note">Made with appreciation · from Prince</p>
     </section>
 
@@ -30,13 +30,33 @@
       <h2>Good people.<br><em>Good memories.</em></h2>
       <p class="section-intro">A few moments from our time together in the Operations Team.</p>
       <div class="photo-grid">
-        <figure class="polaroid tilt-left">
-          <img src="assets/team-memory-1.jpg" alt="A team memory at the office" />
-          <figcaption>A lovely team moment</figcaption>
+        <figure class="memory-card memory-card-one" role="button" tabindex="0" aria-label="View team memory 1" data-photo="0">
+          <img src="asset/team-memory-1.jpeg" alt="Team memory 1" />
+          <figcaption>
+            <span>Memories Worth Keeping</span>
+            <p>Those lunch breaks, endless conversations and little moments of masti will always have a special place in our memories.</p>
+          </figcaption>
         </figure>
-        <figure class="polaroid tilt-right">
-          <img src="assets/team-memory-2.jpg" alt="A group selfie with teammates" />
-          <figcaption>Memories worth keeping</figcaption>
+        <figure class="memory-card memory-card-two" role="button" tabindex="0" aria-label="View team memory 2" data-photo="1">
+          <img src="asset/team-memory-2.jpeg" alt="Team memory 2" />
+          <figcaption>
+            <span>Memories Worth Keeping</span>
+            <p>Time will pass, teams may change, but these memories will always bring a smile.</p>
+          </figcaption>
+        </figure>
+        <figure class="memory-card memory-card-three" role="button" tabindex="0" aria-label="View team memory 3" data-photo="2">
+          <img src="asset/team-memory-3.jpg" alt="Team memory 3" />
+          <figcaption>
+            <span>Memories Worth Keeping</span>
+            <p>Maybe these were just ordinary days then, but they will always be special memories.</p>
+          </figcaption>
+        </figure>
+        <figure class="memory-card memory-card-four" role="button" tabindex="0" aria-label="View team memory 4" data-photo="3">
+          <img src="asset/team-memory-4.jpg" alt="Team memory 4" />
+          <figcaption>
+            <span>Memories Worth Keeping</span>
+            <p>The kind of moments we will always remember.</p>
+          </figcaption>
         </figure>
       </div>
       <p class="photo-caption">The team may change, but the good memories stay.</p>
@@ -44,7 +64,7 @@
     </section>
 
     <section class="screen content-screen letter-screen" id="letter">
-      <div class="section-kicker">02 / FROM THE HEART</div>
+      <div class="section-kicker">02 / A LITTLE THANK YOU</div>
       <h2>A few words<br><em>for you.</em></h2>
       <article class="letter-card">
         <p>Dear Rusali,</p>
@@ -61,7 +81,7 @@
     <section class="screen content-screen final-screen" id="next">
       <div class="section-kicker">03 / YOUR NEXT CHAPTER</div>
       <div class="final-flower" aria-hidden="true">✿</div>
-      <h2>Different team,<br><em>same company.</em></h2>
+      <h2>Team change,<br><em>New beginnigs.</em></h2>
       <p class="final-copy">As you move from the Operations Team to the Payment Team, I just want to say that I'm grateful our paths crossed. The desk-side doubts, quick explanations, and everyday conversations will remain lovely memories.</p>
       <div class="quote-box">“Some people become special not because they are family by blood, but because they make us feel like one of their own.”</div>
       <p class="final-thanks">Thank you for being you, Rusali. ♡</p>
@@ -77,6 +97,14 @@
       <button class="dot" data-go="next" aria-label="Best wishes"></button>
     </nav>
   </main>
+  <div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Memory photo viewer" aria-hidden="true">
+    <button class="viewer-close" type="button" aria-label="Close photo">×</button>
+    <button class="viewer-nav viewer-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="viewer-content">
+      <img id="viewerImage" src="" alt="" />
+    </figure>
+    <button class="viewer-nav viewer-next" type="button" aria-label="Next photo">›</button>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
